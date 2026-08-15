@@ -2,11 +2,11 @@
 
 # Hi there! 👋 I'm Hritwik Deo
 
-### 🚀 Full-Stack Developer | Software Tester | Python & Django | Selenium Automation with Java
+### 🚀  Selenium Automation with Java | Software Tester | Full-Stack Developer | Python & Django 
 
 I'm a Computer Science student passionate about building real-world web applications and testing reliable software.
 
-I work with **Python, Django, Java, Selenium, JavaScript, SQL, HTML and CSS**, and I'm currently strengthening my skills in **Automation Testing with Selenium and Java**.
+I work with **Python, Django,  Selenium, JavaScript, SQL, HTML and CSS**, and I'm currently strengthening my skills in **Automation Testing with Selenium and Java**.
 
 ---
 

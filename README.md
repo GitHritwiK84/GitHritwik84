@@ -1,324 +1,299 @@
-## Hi there 👋
-
 # Hi there! 👋 I'm Hritwik Deo
 
-### 🚀  Selenium Automation with Java | Software Tester | Full-Stack Developer | Python & Django 
+### 🧪 QA Engineer | Manual Testing | Java Selenium Automation | API Testing
 
-I'm a Computer Science student passionate about building real-world web applications and testing reliable software.
+I'm a Computer Science graduate (B.Tech CSE, 2025) with completed Java Software Testing training from QSpiders. I'm interested in ensuring software quality through manual testing, automation testing, API testing, and database validation.
 
-I work with **Python, Django,  Selenium, JavaScript, SQL, HTML and CSS**, and I'm currently strengthening my skills in **Automation Testing with Selenium and Java**.
+I have practical knowledge of **Manual Testing, Core Java, Selenium WebDriver, TestNG, Maven, SQL, and Postman**. I also have a background in Python, Django, and Full-Stack Web Development.
+
+My goal is to contribute to building reliable, efficient, and high-quality software applications.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Student
-- 🤖 Currently learning Automation Testing with Selenium & Java
-- 📋 Manual Testing — Completed / Practiced
-- 🧪 Software Testing Enthusiast
-- 💻 Full-Stack Web Developer
-- 🐍 Python & Django Developer
-- 🌐 HTML, CSS & JavaScript
-- 🗄️ SQL & Database Development
-- 🔥 Currently building **ConnectHub**
-- 🔌 Working with REST APIs & WebSockets
-- 📮 API Testing with Postman
+- 🎓 B.Tech in Computer Science & Engineering (2025)
+- 🧪 Completed Java Software Testing Training at QSpiders
+- 📋 Manual Software Testing
+- 🤖 Selenium Automation Testing with Java
+- ☕ Core Java and OOP Concepts
+- 🧰 TestNG, Maven and Page Object Model (POM)
+- 🔌 API Testing using Postman
+- 🗄️ SQL and Database Testing
+- 🔄 SDLC, STLC and Agile Methodology
+- 🐍 Python & Django Development
+- 🌐 HTML, CSS, JavaScript and Bootstrap
 - 🔧 Git & GitHub
-- 📚 Continuously learning and improving
-- 🎯 Goal: Build and test reliable real-world applications
+- 🎯 Career Focus: Software Testing | QA Engineering | Automation Testing
 
 ---
 
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
-
----
-
-## 🌐 Full-Stack Development
-
-<p>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django%20Channels-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-</p>
-
-### Backend
-
-- Python
-- Django
-- Django REST Framework
-- Django Channels
-- WebSockets
-- REST APIs
-- Authentication
-- CRUD Operations
-
-### Frontend
-
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-- React
-
----
-
-# 🧪 Software Testing
+# 🧪 Software Testing Skills
 
 ## 📋 Manual Testing
 
-I have completed/practiced the fundamentals of Manual Software Testing, including:
-
-- SDLC
-- STLC
-- Test Scenarios
-- Test Cases
-- Test Data
-- Bug Life Cycle
-- Defect Reporting
-- Functional Testing
-- Regression Testing
+- Software Development Life Cycle (SDLC)
+- Software Testing Life Cycle (STLC)
+- Requirement Analysis
+- Test Planning
+- Test Scenarios and Test Case Design
+- Test Data Preparation
+- Test Execution
+- Bug Reporting and Defect Life Cycle
+- Severity and Priority
 - Smoke Testing
 - Sanity Testing
+- Functional Testing
 - Integration Testing
 - System Testing
+- Regression Testing
+- Retesting
+- Compatibility Testing
+- Ad-hoc Testing
+- Performance Testing
 - UI Testing
-- Test Execution
+
+## 🤖 Automation Testing – Java & Selenium
+
+- Core Java
+- Object-Oriented Programming (OOP)
+- Selenium WebDriver
+- Browser Automation
+- Web Element Locators
+- XPath and CSS Selectors
+- Implicit and Explicit Waits
+- Dropdown Handling
+- Alerts and Pop-ups
+- Frames and Windows Handling
+- Mouse and Keyboard Actions
+- TestNG
+- Assertions
+- TestNG Annotations
+- Maven
+- Page Object Model (POM)
+- Data-Driven Testing
+- Apache POI
+- Basic Automation Framework Concepts
+- Git and GitHub
+
+## 🔌 API Testing – Postman
+
+- REST API Testing
+- SOAP Basics
+- GET, POST, PUT and DELETE
+- HTTP Status Codes
+- Request and Response Validation
+- JSON and XML
+- JSONPath
+- CRUD Operations
+- Environment Variables
+- Bearer Token Authentication
+- API Test Case Design
+
+## 🗄️ SQL & Database Testing
+
+- RDBMS
+- MySQL
+- SQL Queries
+- DDL, DML, DCL and TCL
+- Joins
+- Aggregate Functions
+- Constraints
+- Data Validation
+- CRUD Operations
+
+## 🔄 Agile & Test Management
+
+- Agile Methodology
+- Scrum Framework
+- Sprint Planning
+- Daily Scrum
+- Sprint Review
+- Sprint Retrospective
+- Jira Basics
 - Defect Tracking
 
 ---
 
-## 🤖 Automation Testing
+# 🛠️ Tech Stack & Tools
 
-### Currently Learning: Selenium Automation with Java
-
-- Selenium WebDriver
-- Java
-- TestNG
-- Maven
-- Page Object Model (POM)
-- Web Element Locators
-- XPath
-- CSS Selectors
-- Browser Automation
-- Test Scripts
-- Assertions
-- Automated Test Execution
-
-> 🚀 Currently improving my Automation Testing skills by building Selenium + Java test projects.
-
----
-
-# 🗄️ Database
+### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-- MySQL
-- PostgreSQL
-- SQLite
-- SQL Queries
-- Database Design
-- CRUD Operations
-- Relationships
-- Constraints
-
----
-
-# 🔧 Tools & Technologies
+### Testing Tools
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
+<img src="https://img.shields.io/badge/TestNG-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
 </p>
 
-- Git
-- GitHub
-- VS Code
-- Postman
+### Development Technologies
+
+<p>
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+</p>
+
+### Other Tools
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
+
+---
+
+# 🎓 Training & Internship
+
+### QSpiders – Java Software Testing Training
+**March 2026 – October 2026 | Completed**
+
+Completed Java Software Testing training covering:
+
+- Manual Software Testing
+- Core Java and OOP
 - Selenium WebDriver
-- Maven
-- Chrome DevTools
-- REST API Testing
+- TestNG and Maven
+- Automation Testing Concepts
+- API Testing
+- SQL and Database Concepts
+
+### Python Development Internship – Octanet Pvt. Ltd.
+**August 2024 – September 2024**
+
+- Worked with Python programming and OOP concepts.
+- Developed small applications and automation tasks.
+- Practiced data handling, modules, and APIs.
+- Gained exposure to coding practices and version control.
 
 ---
 
-# 🚀 Featured Projects
+# 🚀 Development Projects
 
-## 💬 ConnectHub
+### 💬 ConnectHub – Real-Time Messaging Platform
 
-**ConnectHub** is a real-time messaging platform built with Django.
+A real-time messaging application developed using Django.
 
-### Technologies
+**Technologies:** Python, Django, Django Channels, WebSockets, HTML, CSS, JavaScript, SQLite.
 
-- Python
-- Django
-- Django Channels
-- WebSockets
-- HTML
-- CSS
-- JavaScript
-- SQLite
-- Git & GitHub
-
-### Features
-
-- 🔐 User Registration & Login
-- 👤 User Dashboard
-- 💬 Real-Time Chat
-- ⚡ WebSocket Messaging
-- 👥 User-to-User Conversations
-- 💾 Message Persistence
-- 🟢 Online Chat Interface
-- 📱 Responsive UI
-- 🔍 Chat Search Interface
-
----
-
-## 🎵 Music Player
-
-A web-based music player developed using:
-
-- HTML
-- CSS
-- JavaScript
-
-### Features
-
-- ▶️ Play / Pause
-- ⏭️ Next / Previous
-- 🔀 Shuffle
-- 🔁 Repeat
-- 🔊 Volume Control
-- 📋 Playlist
-- 🎵 Music Controls
-
----
-
-## 🎉 Ganapati Event Manager
-
-A responsive event management website featuring:
-
-- Event services
-- Gallery
-- Contact section
-- WhatsApp integration
-- Call button
-- Image gallery
-- Lightbox
-- Responsive design
-- Animations
-
-### Technologies
-
-- HTML
-- CSS
-- JavaScript
-
----
-
-## 💃 CV Dance Classes
-
-A dance academy website designed to showcase:
-
-- Dance classes
-- Branches
-- Achievements
-- YouTube content
-- Events
+**Features:**
+- User Registration and Login
+- User Dashboard
+- Real-Time Messaging
+- WebSocket Communication
+- User-to-User Conversations
+- Message Persistence
+- Chat Interface
 - Responsive UI
 
-### Technologies
+### 🎬 Movie Recommendation System
 
-- HTML
-- CSS
-- JavaScript
-- TypeScript
+An ML-based movie recommendation application.
+
+**Technologies:** Python, Machine Learning, Streamlit, TMDB API, SQLite.
+
+**Features:**
+- Movie Recommendations
+- Similarity-Based Recommendations
+- Movie Information and Posters
+- User Authentication
+- Data Preprocessing and Feature Extraction
+
+### 🚗 IoT-Based Accident Control System
+
+An IoT prototype designed to detect accidents and send emergency alerts.
+
+**Technologies:** IoT and embedded-system concepts.
+
+### 🏠 Home Care Web Application
+
+A web application for booking and managing home care/interior services.
+
+**Technologies:** HTML, CSS and JavaScript.
+
+### 🎵 Music Player
+
+A web-based music player with playback controls, playlists, shuffle, repeat, and volume control.
+
+**Technologies:** HTML, CSS and JavaScript.
+
+### 💃 CV Dance Classes
+
+A responsive dance academy website showcasing classes, branches, achievements, events, and videos.
+
+**Technologies:** HTML, CSS, JavaScript and TypeScript.
+
+### 🎉 Ganapati Event Manager
+
+An event management website featuring event services, gallery, contact information, and WhatsApp integration.
+
+**Technologies:** HTML, CSS and JavaScript.
+
+### 💍 Sameer Decoration
+
+A wedding and event decoration website with a responsive interface, service sections, and image gallery.
+
+**Technologies:** HTML, CSS and JavaScript.
 
 ---
 
-## 💍 Sameer Decoration
+# 🧪 Software Testing Portfolio
 
-A wedding and event decoration website featuring:
+My QA portfolio focuses on practical testing activities and automation projects.
 
-- Services
-- Gallery
-- Contact information
-- Animated UI
-- Responsive design
+Areas covered:
 
-### Technologies
+- Manual Testing Documentation
+- Test Scenarios and Test Cases
+- Test Execution Reports
+- Bug Reports
+- Selenium Java Automation Scripts
+- TestNG Automation
+- Page Object Model Framework
+- API Testing Collections
+- SQL Database Validation
 
-- HTML
-- CSS
-- JavaScript
+I use GitHub to maintain my practice projects, testing documentation, automation scripts, and development work.
 
 ---
-
-# 🧪 Testing Projects
-
-I'm also building testing projects to strengthen my practical experience.
-
-### Manual Testing
-
-Practicing:
-
-```text
-Requirement Analysis
-       ↓
-Test Scenario
-       ↓
-Test Case Creation
-       ↓
-Test Data
-       ↓
-Test Execution
-       ↓
-Defect Reporting
-       ↓
-Retesting
-       ↓
-Regression Testing
-
 
 # 🤝 Connect With Me
 
 <p align="left">
-
 <a href="https://github.com/GitHritwik84">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
+<a href="https://www.linkedin.com/in/hritwik-deo-600711253/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:hritwikdeo8413@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </p>
+
+📍 Bengaluru, Karnataka, India
 
 ---
 
-## 💡 Developer Mindset
+## 💡 My Approach
 
-> **Code. Test. Improve. Repeat. 🚀**
+> **Understand. Test. Identify. Report. Improve. Repeat. 🚀**
 
-I'm always interested in learning new technologies, building projects, solving problems, and improving software quality.
+I believe software quality is not just about finding bugs; it's about delivering reliable, user-friendly, and efficient applications.
 
-### ⭐ Thanks for visiting my profile!
-
-**If you find my projects useful, consider giving them a ⭐**
+Thanks for visiting my GitHub profile! ⭐

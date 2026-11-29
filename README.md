@@ -1,6 +1,6 @@
 # Hi there! 👋 I'm Hritwik Deo
 
-### 🧪 QA Engineer | Manual Testing | Java Selenium Automation | API Testing
+### 🧪 QA Engineer | Manual Testing | Java Selenium Automation
 
 I'm a Computer Science graduate (B.Tech CSE, 2025) with completed Java Software Testing training from QSpiders. I'm interested in ensuring software quality through manual testing, automation testing, API testing, and database validation.
 
